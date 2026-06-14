@@ -21,7 +21,7 @@ https://www.pythonanywhere.com/
 Open a PythonAnywhere Bash console:
 
 ```bash
-git clone --depth 1 https://github.com/alameenShameer/Tourney.git
+git clone --depth 1 https://github.com/ajasnizam/Tourney.git
 cd Tourney
 ```
 
